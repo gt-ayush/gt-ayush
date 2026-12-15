@@ -1,0 +1,25 @@
+name: README CI
+
+on:
+  pull_request:
+    paths:
+      - 'README.md'
+
+jobs:
+  lint-readme:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install markdownlint-cli2
+        run: npm install markdownlint-cli2@latest
+
+      - name: Lint README.md
+        run: npx markdownlint-cli2 README.md
