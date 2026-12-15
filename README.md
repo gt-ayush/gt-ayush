@@ -112,4 +112,4 @@
 </tr>
 </table>
 
-<p align="center"><sub>Ayush Kumar Gupta · recruiter-ready profile generated with </sub></p>
+<p align="center"><sub>Ayush Kumar Gupta</sub></p>
