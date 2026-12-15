@@ -113,3 +113,8 @@
 </table>
 
 <p align="center"><sub>Ayush Kumar Gupta</sub></p>
+
+<!-- THOUGHT_FOR_THE_DAY_START -->
+**Tuesday**
+> Small consistent actions build extraordinary momentum.
+<!-- THOUGHT_FOR_THE_DAY_END -->
