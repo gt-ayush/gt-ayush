@@ -115,6 +115,6 @@
 <p align="center"><sub>Ayush Kumar Gupta</sub></p>
 
 <!-- THOUGHT_FOR_THE_DAY_START -->
-**Tuesday**
-> Small consistent actions build extraordinary momentum.
+**Wednesday**
+> Code is poetry written for machines.
 <!-- THOUGHT_FOR_THE_DAY_END -->
