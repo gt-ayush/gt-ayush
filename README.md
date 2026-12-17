@@ -115,6 +115,6 @@
 <p align="center"><sub>Ayush Kumar Gupta</sub></p>
 
 <!-- THOUGHT_FOR_THE_DAY_START -->
-**Wednesday**
-> Code is poetry written for machines.
+**Thursday**
+> Stay curious and keep learning.
 <!-- THOUGHT_FOR_THE_DAY_END -->
