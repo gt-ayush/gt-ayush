@@ -115,6 +115,6 @@
 <p align="center"><sub>Ayush Kumar Gupta</sub></p>
 
 <!-- THOUGHT_FOR_THE_DAY_START -->
-**Thursday**
-> Stay curious and keep learning.
+**Friday**
+> Push through the final hours; you've earned the upcoming break.
 <!-- THOUGHT_FOR_THE_DAY_END -->
