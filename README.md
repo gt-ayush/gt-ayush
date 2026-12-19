@@ -115,6 +115,6 @@
 <p align="center"><sub>Ayush Kumar Gupta</sub></p>
 
 <!-- THOUGHT_FOR_THE_DAY_START -->
-**Friday**
-> Push through the final hours; you've earned the upcoming break.
+**Saturday**
+> The best time to plant a tree was 20 years ago. The second best time is now.
 <!-- THOUGHT_FOR_THE_DAY_END -->
