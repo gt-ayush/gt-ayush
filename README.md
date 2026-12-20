@@ -115,6 +115,6 @@
 <p align="center"><sub>Ayush Kumar Gupta</sub></p>
 
 <!-- THOUGHT_FOR_THE_DAY_START -->
-**Saturday**
-> The best time to plant a tree was 20 years ago. The second best time is now.
+**Sunday**
+> A bug is just an undocumented feature waiting to be fixed.
 <!-- THOUGHT_FOR_THE_DAY_END -->
