@@ -115,6 +115,6 @@
 <p align="center"><sub>Ayush Kumar Gupta</sub></p>
 
 <!-- THOUGHT_FOR_THE_DAY_START -->
-**Sunday**
+**Monday**
 > A bug is just an undocumented feature waiting to be fixed.
 <!-- THOUGHT_FOR_THE_DAY_END -->
