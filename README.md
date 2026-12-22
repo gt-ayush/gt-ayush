@@ -115,6 +115,6 @@
 <p align="center"><sub>Ayush Kumar Gupta</sub></p>
 
 <!-- THOUGHT_FOR_THE_DAY_START -->
-**Monday**
-> A bug is just an undocumented feature waiting to be fixed.
+**Tuesday**
+> Tuesday is the day to push through the resistance.
 <!-- THOUGHT_FOR_THE_DAY_END -->
