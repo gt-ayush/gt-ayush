@@ -115,6 +115,6 @@
 <p align="center"><sub>Ayush Kumar Gupta</sub></p>
 
 <!-- THOUGHT_FOR_THE_DAY_START -->
-**Tuesday**
-> Tuesday is the day to push through the resistance.
+**Wednesday**
+> Don't forget to hydrate and stretch!
 <!-- THOUGHT_FOR_THE_DAY_END -->
