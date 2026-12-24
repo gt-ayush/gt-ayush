@@ -115,6 +115,6 @@
 <p align="center"><sub>Ayush Kumar Gupta</sub></p>
 
 <!-- THOUGHT_FOR_THE_DAY_START -->
-**Wednesday**
+**Thursday**
 > Don't forget to hydrate and stretch!
 <!-- THOUGHT_FOR_THE_DAY_END -->
