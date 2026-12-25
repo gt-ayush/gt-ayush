@@ -115,6 +115,6 @@
 <p align="center"><sub>Ayush Kumar Gupta</sub></p>
 
 <!-- THOUGHT_FOR_THE_DAY_START -->
-**Thursday**
-> Don't forget to hydrate and stretch!
+**Friday**
+> Friday is for reflecting on wins and preparing for rest.
 <!-- THOUGHT_FOR_THE_DAY_END -->
