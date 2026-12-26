@@ -115,6 +115,6 @@
 <p align="center"><sub>Ayush Kumar Gupta</sub></p>
 
 <!-- THOUGHT_FOR_THE_DAY_START -->
-**Friday**
-> Friday is for reflecting on wins and preparing for rest.
+**Saturday**
+> Disconnect to reconnect. Enjoy the weekend.
 <!-- THOUGHT_FOR_THE_DAY_END -->
