@@ -115,6 +115,6 @@
 <p align="center"><sub>Ayush Kumar Gupta</sub></p>
 
 <!-- THOUGHT_FOR_THE_DAY_START -->
-**Saturday**
-> Disconnect to reconnect. Enjoy the weekend.
+**Sunday**
+> Rest is not laziness; it is preparation for the next beginning.
 <!-- THOUGHT_FOR_THE_DAY_END -->
