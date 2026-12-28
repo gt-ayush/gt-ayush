@@ -115,6 +115,6 @@
 <p align="center"><sub>Ayush Kumar Gupta</sub></p>
 
 <!-- THOUGHT_FOR_THE_DAY_START -->
-**Sunday**
-> Rest is not laziness; it is preparation for the next beginning.
+**Monday**
+> Simplicity is the soul of efficiency.
 <!-- THOUGHT_FOR_THE_DAY_END -->
