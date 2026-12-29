@@ -115,6 +115,6 @@
 <p align="center"><sub>Ayush Kumar Gupta</sub></p>
 
 <!-- THOUGHT_FOR_THE_DAY_START -->
-**Monday**
-> Simplicity is the soul of efficiency.
+**Tuesday**
+> Stay curious and keep learning.
 <!-- THOUGHT_FOR_THE_DAY_END -->
