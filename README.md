@@ -115,6 +115,6 @@
 <p align="center"><sub>Ayush Kumar Gupta</sub></p>
 
 <!-- THOUGHT_FOR_THE_DAY_START -->
-**Wednesday**
-> Don't forget to hydrate and stretch!
+**Thursday**
+> Use today to wrap up the loose ends before the week closes.
 <!-- THOUGHT_FOR_THE_DAY_END -->
