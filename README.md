@@ -115,6 +115,6 @@
 <p align="center"><sub>Ayush Kumar Gupta</sub></p>
 
 <!-- THOUGHT_FOR_THE_DAY_START -->
-**Thursday**
-> Use today to wrap up the loose ends before the week closes.
+**Friday**
+> Simplicity is the soul of efficiency.
 <!-- THOUGHT_FOR_THE_DAY_END -->
